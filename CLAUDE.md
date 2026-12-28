@@ -54,9 +54,9 @@ Eigene Entscheidungen:
 ### GitHub-Repo (28.12.2026)
 Vorgabe von Kenneth:
 - Das Projekt liegt in `kong003/HAP-Converter` (öffentlich, von Kenneth angelegt).
+- Bewusst keine Lizenz: Andere dürfen den Code ansehen, aber nicht frei nutzen.
 
 Eigene Entscheidungen:
 - Nur der Quellcode liegt im Repo. Die gebaute App und FFmpeg bleiben draußen; das passt zur Vorgabe „keine Weitergabe“ und hält das Repo klein.
 - README auf Deutsch, wie Oberfläche und Kommentare.
 - Commits nutzen die GitHub-Noreply-Adresse, damit keine private E-Mail-Adresse öffentlich wird (nur in diesem Repo eingestellt).
-- Keine Lizenz gewählt, das entscheidet Kenneth.
